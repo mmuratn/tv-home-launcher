@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>My TV Home</title>
+<style>
+  body { margin: 0; padding: 80px; background: #10141c; color: #fff; font: 32px sans-serif; }
+  #grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .tile { height: 200px; display: flex; align-items: center; justify-content: center; text-align: center; background: #222a38; border-radius: 16px; border: 6px solid transparent; }
+  .tile.on { border-color: #6cc4ff; background: #30405a; }
+</style>
+<p id="msg"></p>
+<div id="grid"></div>
+<script src="main.js"></script>

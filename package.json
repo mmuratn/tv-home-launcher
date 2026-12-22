@@ -1,0 +1,8 @@
+{
+  "name": "tv-home-launcher",
+  "version": "0.1.0",
+  "packageType": "app",
+  "appName": "My TV Home",
+  "appPath": "app/index.html",
+  "keys": []
+}
